@@ -1,0 +1,11 @@
+{
+  "name": "TabSil-1.5",
+  "developer": "Aiden-Jeon",
+  "parameters": "221.548733M",
+  "licence": "Apache-2.0",
+  "weights": "https://huggingface.co/aiden-jeon/tabsil-1-5",
+  "code": "https://github.com/Aiden-Jeon/tabsil",
+  "pretraining_data": "Only synthetic tables from the TabICLv2 graph SCM prior, including the high-cardinality categorical and structured missingness transforms in the second stage. The training recipe and prior generators are available at https://github.com/Aiden-Jeon/tabsil/tree/v0.2.5/training",
+  "contact": "https://github.com/Aiden-Jeon",
+  "readout": "Mean over time of the four concatenated CLS tokens after the second of six column/row block pairs (1,024 features). Each recording is a table of up to 32 evenly spaced time steps, with the channels and a running time index as columns."
+}
